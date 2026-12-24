@@ -1,6 +1,6 @@
 // Хранит копию приложения на телефоне, чтобы оно открывалось без интернета.
 // Страница всегда сначала берётся из сети (так работают обновления), копия — только запасной вариант.
-const CACHE = 'mera-ae92688453';
+const CACHE = 'mera-1c642b6b71';
 const FILES = ['./', './apple-touch-icon.png', './icon-512.png', './manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {
