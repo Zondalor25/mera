@@ -1,9 +1,11 @@
 // Хранит копию приложения на телефоне, чтобы оно открывалось без интернета.
 // Страница всегда сначала берётся из сети (так работают обновления), копия — только запасной вариант.
-const CACHE = 'mera-908766939b';
+const CACHE = 'mera-39a314d20e';
 // Рисунки техники лежат отдельно, чтобы не скачивать их заново при каждом обновлении приложения.
 const PICS = 'meraex-639709728d';
 const PIC_IDS = ["0004", "0005", "0014", "0018", "0024", "0025", "0027", "0028", "0029", "0030", "0031", "0032", "0033", "0038", "0042", "0043", "0048", "0049", "0054", "0055", "0056", "0061", "0066", "0075", "0077", "0078", "0079", "0081", "0086", "0091", "0092", "0093", "0096", "0098", "0099", "0101", "0103", "0105", "0107", "0109", "0112", "0113", "0114", "0115", "0117", "0118", "0119", "0120", "0121", "0122", "0123", "0124", "0127", "0129", "0130", "0137", "0138", "0142", "0147", "0152", "0155", "0156", "0157", "0158", "0162", "0183", "0188", "0198", "0204", "0205", "0206", "0211", "0212", "0216", "0220", "0224", "0226", "0227", "0231", "0239", "0261", "0273", "0279", "0281", "0282", "0284", "0286", "0287", "0288", "0291", "c09", "c46", "f90_1", "s23", "s24", "s47"];
+// База товаров с марками: тоже отдельно, меняется редко.
+const BRANDS = 'merabr-29bf6226aa';
 const FILES = ['./', './apple-touch-icon.png', './icon-512.png', './manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {
@@ -13,14 +15,18 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((key) => (key.startsWith('mera-') && key !== CACHE) || (key.startsWith('meraex-') && key !== PICS)).map((key) => caches.delete(key))))
+      .then((keys) => Promise.all(keys.filter((key) => (key.startsWith('mera-') && key !== CACHE) || (key.startsWith('meraex-') && key !== PICS) || (key.startsWith('merabr-') && key !== BRANDS)).map((key) => caches.delete(key))))
       .then(() => self.clients.claim())
   );
 });
 
 // Страница просит докачать рисунки уже после запуска, поэтому открытие не замедляется.
 self.addEventListener('message', (event) => {
-  if (event.data !== 'pics') return;
+  if (event.data !== 'pics' && event.data !== 'extra') return;
+  event.waitUntil(caches.open(BRANDS).then(async (cache) => {
+    const url = './brands.js?29bf6226aa';
+    if (!(await cache.match(url))) await cache.add(new Request(url, { cache: 'reload' })).catch(() => {});
+  }));
   event.waitUntil(caches.open(PICS).then(async (cache) => {
     for (const id of PIC_IDS) {
       const url = './ex/' + id + '.webp?639709728d';

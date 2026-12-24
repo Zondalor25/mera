@@ -6,7 +6,7 @@
 
 - Состав продуктов: USDA FoodData Central, SR Legacy (общественное достояние).
 - Готовые блюда: расчёт из сырых продуктов, потеря веса при готовке по таблице FSANZ (Weight change factors). Цифры примерные.
-- Поиск по штрихкоду: Open Food Facts, лицензия ODbL.
+- Товары с марками (`brands.js`), обычные магазинные продукты и поиск по штрихкоду: [Open Food Facts](https://world.openfoodfacts.org), © участники Open Food Facts. База `brands.js` это очищенная выборка из официальной выгрузки (страны Россия, Беларусь, Казахстан), она распространяется на условиях [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/), содержимое на условиях [Database Contents License](https://opendatacommons.org/licenses/dbcl/1-0/). Что изменено: оставлены название, марка, КБЖУ, клетчатка, сахар, насыщенные жиры, натрий и вес; недостающие калории досчитаны по БЖУ; записи с несходящимися значениями и повторы убраны.
 - Распознавание штрихкода: ZXing for JS, Apache License 2.0.
 - Рисунки упражнений (папка `ex`): [Everkinetic](https://github.com/everkinetic/data), автор проекта Greg Priday, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Изменения: SVG переведены в WebP, белая заливка убрана, начало и конец движения собраны в один файл, несколько поз собраны из разных рисунков. Изменённые рисунки распространяются на тех же условиях, CC BY-SA 4.0.
 - Карта мышц: [body-muscles](https://github.com/vulovix/body-muscles), Apache License 2.0. Изменения: зоны размечены заново, контуры упрощены.
