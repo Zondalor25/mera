@@ -7,7 +7,8 @@
 - Состав продуктов: USDA FoodData Central, SR Legacy (общественное достояние).
 - Поиск по штрихкоду: Open Food Facts, лицензия ODbL.
 - Распознавание штрихкода: ZXing for JS, Apache License 2.0.
-- Рисунки упражнений (папка `ex`): [Everkinetic](https://github.com/everkinetic/data), автор проекта Greg Priday, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Изменения: SVG переведены в WebP, белая заливка убрана, начало и конец движения собраны в один файл. Изменённые рисунки распространяются на тех же условиях, CC BY-SA 4.0.
+- Рисунки упражнений (папка `ex`, кроме файлов `m*.webp`): [Everkinetic](https://github.com/everkinetic/data), автор проекта Greg Priday, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Изменения: SVG переведены в WebP, белая заливка убрана, начало и конец движения собраны в один файл. Изменённые рисунки распространяются на тех же условиях, CC BY-SA 4.0.
+- Файлы `ex/m*.webp`: собственные схемы проекта.
 - Шрифт Golos Text: SIL Open Font License 1.1.
 
 Приложение не заменяет консультацию врача.
