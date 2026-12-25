@@ -18,6 +18,7 @@
 - Распознавание штрихкода: ZXing for JS, Apache License 2.0.
 - Рисунки упражнений (папка `ex`): [Everkinetic](https://github.com/everkinetic/data), автор проекта Greg Priday, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Изменения: SVG переведены в WebP, белая заливка убрана, начало и конец движения собраны в один файл, несколько поз собраны из разных рисунков. Изменённые рисунки распространяются на тех же условиях, CC BY-SA 4.0.
 - Карта мышц: [body-muscles](https://github.com/vulovix/body-muscles), Apache License 2.0. Изменения: зоны размечены заново, контуры упрощены.
+- Иконки: [Phosphor Icons](https://phosphoricons.com), Copyright (c) 2023 Phosphor Icons, [MIT](https://github.com/phosphor-icons/core/blob/main/LICENSE). Банан, яблоко, молоко, мясо, вафля и ещё несколько нарисованы для «Меры».
 - Уровни работы мышц: оценка по опубликованным исследованиям ЭМГ, ссылки есть в карточках упражнений.
 - Шрифт Golos Text: SIL Open Font License 1.1.
 
